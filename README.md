@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=220&section=header&text=Assiut%20University%20Training&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Newcomers%20C%2B%2B%20Solutions%20%E2%80%A2%20Sheets%20%26%20Contests&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Assiut University Training - Newcomers Banner" />
+<img src="assets/banner.svg" width="100%" alt="Assiut University Training - Newcomers Banner" />
 
 <!-- Badges -->
 <p>
@@ -275,5 +275,5 @@ See [**`docs/code-review.md`**](./docs/code-review.md) for the complete breakdow
 This repository is licensed under the **Apache License 2.0** — see the [`LICENSE`](./LICENSE) file for full details.
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=120&section=footer&text=Built%20with%20C%2B%2B%20%E2%80%A2%20Omar%20Khalifa&fontSize=16&fontColor=ffffff&fontAlignY=68" width="100%" alt="Footer Banner" />
+  <img src="assets/footer.svg" width="100%" alt="Footer Banner" />
 </div>
